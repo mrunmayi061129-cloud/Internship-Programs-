@@ -41,8 +41,16 @@ merge_sort(arr)
 print("Sorted marks: ", arr)
 
 print("Top three marks: ")
+total = 0
 for i in range(len(arr)-3, len(arr)):
   print(arr[i])
+  total += arr[i]
+
+average = (total)/3
+print("Average: ",average)
+  
+  
+  
   
 
 
