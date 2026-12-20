@@ -12,7 +12,7 @@ class SinglyLinkedList:
     def is_empty(self):
         return self.head == None
         
-""" Inserts Element at given index position."""
+    """ Inserts Element at given index position."""
     
     def insert(self, data, index):
          
@@ -48,8 +48,8 @@ class SinglyLinkedList:
         if current is None:
             print("Index out of range")
             return
-
-""" Removes/Deletes the element given by data/key."""
+            
+    """ Removes/Deletes the element given by data/key."""
 
     def remove(self,key):
         current = self.head
@@ -69,7 +69,7 @@ class SinglyLinkedList:
 
         return current 
 
-""" Searches element desired by the user based on data."""
+    """ Searches element desired by the user based on data."""
 
     def search(self, key):
         current = self.head
@@ -82,7 +82,7 @@ class SinglyLinkedList:
         print("element not in the list")
         return None
         
-""" Displays the elements in linked list arrangement in the output."""
+    """ Displays the elements in String presentation in the output."""
 
     def display(self):
         current = self.head
