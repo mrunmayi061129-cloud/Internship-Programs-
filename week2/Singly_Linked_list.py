@@ -1,8 +1,9 @@
+""" Inputs Data and address of next node given by the user."""
+
 class Node:
     def __init__(self,data):
         self.data = data 
         self.next_node = None
-
 
 class SinglyLinkedList:
     def __init__(self):
@@ -10,6 +11,8 @@ class SinglyLinkedList:
 
     def is_empty(self):
         return self.head == None
+        
+""" Inserts Element at given index position."""
     
     def insert(self, data, index):
          
@@ -46,6 +49,8 @@ class SinglyLinkedList:
             print("Index out of range")
             return
 
+""" Removes/Deletes the element given by data/key."""
+
     def remove(self,key):
         current = self.head
         previous = None
@@ -64,6 +69,8 @@ class SinglyLinkedList:
 
         return current 
 
+""" Searches element desired by the user based on data."""
+
     def search(self, key):
         current = self.head
         while current:
@@ -74,6 +81,8 @@ class SinglyLinkedList:
                 
         print("element not in the list")
         return None
+        
+""" Displays the elements in linked list arrangement in the output."""
 
     def display(self):
         current = self.head
